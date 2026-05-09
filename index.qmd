@@ -1,0 +1,38 @@
+---
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "My Professional Portfolio"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: projects.qmd
+        text: Marketing Projects
+      - href: dashboard.qmd
+        text: Dashboard
+      - href: presentation.qmd
+        text: Presentation
+      - href: analytics.qmd
+        text: Google Analytics
+
+format:
+  html:
+    theme: lux
+    css: styles.css
+    toc: true
+---
+
+
+
+
+
+
+
+
+
+
+
+
