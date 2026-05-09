@@ -1,21 +1,22 @@
 project:
   type: website
+  output-dir: docs
 
 website:
-  title: "my_portfolio"
+  title: "Matthew Mayer"
   navbar:
+    background: light
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: projects.qmd
+        text: Projects
+      - href: dashboard.qmd
+        text: Dashboard
+      - href: presentation.qmd
+        text: Presentation
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
-    css: styles.css
+    theme: lux
     toc: true
-
-editor: visual
-
