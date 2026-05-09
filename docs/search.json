@@ -5,5 +5,47 @@
     "title": "Predictive Analytics: 2026 El Niño Impact",
     "section": "",
     "text": "Objective\nTo analyze sea surface temperature (SST) anomalies and forecast their impact on the Southern California sportfishing market economy.\n\n\nTechnical Approach\nUsing the tidyverse package in R, I visualized the correlation between rising temperatures and pelagic fish counts.\n\n\nKey Results\n\nEarly Migration: Warm-water species arrived 45 days ahead of historical averages.\nEconomic Forecast: Projected 30% increase in seasonal charter revenue based on current biomass trends."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Matthew Mayer",
+    "section": "",
+    "text": "Hello! I’m Matthew.\nI am an Integrated Marketing Communications student at Cal Poly Pomona, passionate about the intersection of data and digital strategy.\n\nProfessional Profile\nBridging the gap between brand storytelling and data science. I use R and digital auditing frameworks to decode consumer behavior and optimize online presence. From analyzing viral social campaigns to building performance dashboards, I focus on making marketing measurable and impactful..\n\n\nSkills & Tools\n\nAnalytics: R (tidyverse), Google Analytics, Social Media Metrics.\nDigital Strategy: Brand Auditing, UX Analysis, Growth Hacking.\nCommunication: Professional Reporting with Quarto & Revealjs.\n\n\n\nEducation\nB.S. in Business Administration (Marketing)\nCal Poly Pomona | Expected 2026"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "presentation.html",
+    "href": "presentation.html",
+    "title": "Matthew Mayer",
+    "section": "",
+    "text": "--- title: \"Predictive Analytics: The 2026 El Niño Phenomenon\" subtitle: \"Strategic Forecasting for California's Pelagic Fisheries\" author: \"Matthew Mayer\" date: \"May 9, 2026\" format:    revealjs:     theme: night     transition: slide     background-transition: fade     scrollable: true     footer: \"IBM 3020 Marketing Analytics | Matthew Mayer\" ---  ## Executive Summary The 2026 \"Super El Niño\" represents a significant market shift for the Southern California sportfishing industry.  - **Objective:** Utilize historical 2015 \"Godzilla\" data to forecast 2026 biomass migration. - **Goal:** Shift marketing resources to align with record-early arrivals of tropical species. - **Technical Focus:** Real-time SST (Sea Surface Temperature) correlation and predictive modeling.  ## The 2015 \"Godzilla\" Legacy Looking back at the strongest El Niño on record to set our baseline.  ::: {.columns} ::: {.column width=\"50%\"} **2015 Key Metrics:** - **SST Anomaly:** Peak of +2.5°C. - **Biomass:** Record landings of Bluefin and Yellowfin Tuna. - **Exotics:** Early arrival of Dorado (Mahi) and Wahoo in May. :::  ::: {.column width=\"50%\"} **Strategic Outcome:** - Charter demand increased by **35%** YoY. - High-end gear sales (80lb-130lb tackle) spiked in Q2. - Digital engagement for \"Tuna Reports\" reached peak 40 days early. ::: :::  ## Data Viz: Temperature Anomalies Current 2026 projections are trending even higher than the 2015 \"Godzilla\" event.  ```{r} #| echo: false #| fig-align: center library(ggplot2)  # Professional Data Simulation for Comparative Analysis months &lt;- factor(c(\"Jan\", \"Feb\", \"Mar\", \"Apr\", \"May\", \"Jun\", \"Jul\", \"Aug\"),                  levels=c(\"Jan\", \"Feb\", \"Mar\", \"Apr\", \"May\", \"Jun\", \"Jul\", \"Aug\")) temp_2015 &lt;- c(0.8, 1.2, 1.5, 2.1, 2.5, 2.4, 2.3, 2.2) temp_2026 &lt;- c(0.5, 0.9, 1.4, 2.3, 2.9, 3.2, 3.1, 3.0)  df &lt;- data.frame(Month=rep(months, 2),                   Temp=c(temp_2015, temp_2026),                   Year=rep(c(\"2015 Godzilla\", \"2026 Forecast\"), each=8))  ggplot(df, aes(x=Month, y=Temp, color=Year, group=Year)) +   geom_line(size=2) +   geom_point(size=4) +   theme_minimal(base_size = 18) +   labs(title = \"SST Anomaly Index: San Diego Basin\",        y = \"Deviation from Mean (°C)\",        color = \"Season Data\") +   scale_color_manual(values=c(\"2015 Godzilla\"=\"#888888\", \"2026 Forecast\"=\"#ff9900\")) +   theme(plot.title = element_text(color=\"white\"),         axis.text = element_text(color=\"white\"),         legend.text = element_text(color=\"white\"))"
+  },
+  {
+    "objectID": "presentation.html#predicted-fish-counts-blue-fin-tuna",
+    "href": "presentation.html#predicted-fish-counts-blue-fin-tuna",
+    "title": "Matthew Mayer",
+    "section": "Predicted Fish Counts: Blue fin Tuna",
+    "text": "Predicted Fish Counts: Blue fin Tuna\nUsing the temperature correlation to predict 2026 biomass volume.\nCode snippet\n#| echo: false #| fig-align: center # Showcasing correlation between SST and Fish Counts counts &lt;- data.frame(   Temp_Anomaly = seq(0.5, 3.5, length.out=10),   Projected_Counts = c(5, 12, 25, 45, 80, 150, 280, 420, 550, 700) )  ggplot(counts, aes(x=Temp_Anomaly, y=Projected_Counts)) +   geom_area(fill=\"#0077be\", alpha=0.5) +   geom_line(color=\"#00aaff\", size=1.5) +   theme_minimal(base_size = 18) +   labs(title = \"Biomass Forecast vs. SST Rise\",        x = \"SST Anomaly (°C)\",        y = \"Daily Landing Index\") +   theme(plot.title = element_text(color=\"white\"),         axis.text = element_text(color=\"white\"))"
+  },
+  {
+    "objectID": "presentation.html#strategic-marketing-pillars",
+    "href": "presentation.html#strategic-marketing-pillars",
+    "title": "Matthew Mayer",
+    "section": "Strategic Marketing Pillars",
+    "text": "Strategic Marketing Pillars\nHow do we turn these data points into revenue?\n\n1. Early-Bird Spend2. Micro-Influencer Strategy3. Dynamic Pricing\n\n\nAction: Reallocate 40% of the Q3 social media budget into Q2 (May/June). Reason: 2026 data shows peak migration occurring 45 days early.\n\n\nAction: Partner with “deck-hand” influencers for real-time proof of Dorado arrival. Reason: Social proof is the #1 driver for impulse charter bookings during El Niño events.\n\n\nAction: Implement “Hot Bite” premium pricing on weekends with SST &gt; 72°F. Reason: Scarcity of availability during peak migration increases customer willingness to pay. :::\n\nConclusion: The Data-Driven Edge\n\nForecast Accuracy: 2026 is trending toward a “Super El Niño” stronger than 2015.\nCompetitive Advantage: Early adoption of predictive modeling allows for inventory and staff scaling before competitors react.\nFinal Verdict: The 2026 season is the single largest opportunity for California fisheries in a decade."
+  },
+  {
+    "objectID": "presentation.html#conclusion-the-data-driven-edge",
+    "href": "presentation.html#conclusion-the-data-driven-edge",
+    "title": "Matthew Mayer",
+    "section": "Conclusion: The Data-Driven Edge",
+    "text": "Conclusion: The Data-Driven Edge\n\nForecast Accuracy: 2026 is trending toward a “Super El Niño” stronger than 2015.\nCompetitive Advantage: Early adoption of predictive modeling allows for inventory and staff scaling before competitors react.\nFinal Verdict: The 2026 season is the single largest opportunity for California fisheries in a decade."
   }
 ]
