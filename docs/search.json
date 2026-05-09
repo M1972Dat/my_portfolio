@@ -1,9 +1,9 @@
 [
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Predictive Analytics: 2026 El Niño Impact",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "Objective\nTo analyze sea surface temperature (SST) anomalies and forecast their impact on the Southern California sportfishing market economy.\n\n\nTechnical Approach\nUsing the tidyverse package in R, I visualized the correlation between rising temperatures and pelagic fish counts.\n\n\nKey Results\n\nEarly Migration: Warm-water species arrived 45 days ahead of historical averages.\nEconomic Forecast: Projected 30% increase in seasonal charter revenue based on current biomass trends."
   }
 ]

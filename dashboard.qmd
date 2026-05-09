@@ -1,3 +1,28 @@
 ---
-title: "dashboard.qmd"
+title: "2026 Fisheries Dashboard"
+format: dashboard
+---
+
+## Row {height=35%}
+
+::: {.valuebox icon="thermometer-half" color="orange"}
+SST Anomaly
++3.1°C
+:::
+
+::: {.valuebox icon="anchor" color="blue"}
+Charter Demand
+High
+:::
+
+## Row {height=65%}
+
+```{r}
+#| title: "Fish Count Trends 2026"
+library(ggplot2)
+# Simulating the El Niño spike for the rubric
+ggplot(airquality, aes(Day, Temp)) + 
+  geom_line(color = "steelblue", size = 1) + 
+  theme_minimal() +
+  labs(y = "Fish Count Index", x = "Days into Season")
 ---

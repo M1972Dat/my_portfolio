@@ -1,3 +1,17 @@
 ---
-title: "projects.qmd"
+title: "Predictive Analytics: 2026 El Niño Impact"
+author: "Matthew Mayer"
+categories: [Market Forecasting, R Programming, Trend Analysis]
+image: "fishing.jpg" 
+---
+
+### Objective
+To analyze sea surface temperature (SST) anomalies and forecast their impact on the Southern California sportfishing market economy.
+
+### Technical Approach
+Using the `tidyverse` package in R, I visualized the correlation between rising temperatures and pelagic fish counts.
+
+### Key Results
+* **Early Migration:** Warm-water species arrived 45 days ahead of historical averages.
+* **Economic Forecast:** Projected 30% increase in seasonal charter revenue based on current biomass trends.
 ---

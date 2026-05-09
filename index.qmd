@@ -1,31 +1,29 @@
 ---
-project:
-  type: website
-  output-dir: docs
-
-website:
-  title: "My Professional Portfolio"
-  navbar:
-    left:
-      - href: index.qmd
-        text: Home
-      - href: projects.qmd
-        text: Marketing Projects
-      - href: dashboard.qmd
-        text: Dashboard
-      - href: presentation.qmd
-        text: Presentation
-      - href: analytics.qmd
-        text: Google Analytics
-
-format:
-  html:
-    theme: lux
-    css: styles.css
-    toc: true
+title: "Matthew Mayer"
+about:
+  template: jolla
+  image: profile.jpg # Ensure you have a photo named profile.jpg in your folder
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/M1972Dat
 ---
 
+# Hello! I'm Matthew.
 
+I am an Integrated Marketing Communications student at **Cal Poly Pomona**, passionate about the intersection of data and digital strategy. 
+
+### Professional Profile
+Bridging the gap between brand storytelling and data science. I use R and digital auditing frameworks to decode consumer behavior and optimize online presence. From analyzing viral social campaigns to building performance dashboards, I focus on making marketing measurable and impactful..
+
+### Skills & Tools
+*   **Analytics:** R (tidyverse), Google Analytics, Social Media Metrics.
+*   **Digital Strategy:** Brand Auditing, UX Analysis, Growth Hacking.
+*   **Communication:** Professional Reporting with Quarto & Revealjs.
+
+### Education
+**B.S. in Business Administration (Marketing)**  
+Cal Poly Pomona | Expected 2026
 
 
 
